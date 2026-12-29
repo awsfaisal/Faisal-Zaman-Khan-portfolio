@@ -343,13 +343,23 @@ function App() {
           </div>
         </section>
 
-        <section id="contact" className="mx-auto max-w-6xl px-6 py-24 text-center [&_p]:mx-auto [&_p]:text-center">
-          <SectionTitle
-            eyebrow="Let's connect"
-            title="Get In Touch"
-            description="I'm open to connecting with people, learning from the community, and exploring opportunities in cloud and DevOps."
-          />
+        <section id="contact" className="mx-auto max-w-6xl px-6 py-24 text-center">
+  <div className="mb-12 flex flex-col items-center text-center">
 
+    <span className="text-sm font-semibold uppercase tracking-[0.25em] text-blue-600">
+      Let's Connect
+    </span>
+
+    <h2 className="mt-4 text-4xl font-bold text-slate-900">
+      Get In Touch
+    </h2>
+
+    <p className="mx-auto mt-4 max-w-3xl text-center text-lg leading-relaxed text-slate-600">
+      I'm open to connecting with people, learning from the community,
+      and exploring opportunities in Cloud and DevOps.
+    </p>
+
+  </div>
           <a
             href="mailto:faisal8409developer@gmail.com"
             className="inline-flex items-center rounded-lg bg-blue-600 px-7 py-3 font-semibold text-white hover:bg-blue-700"
