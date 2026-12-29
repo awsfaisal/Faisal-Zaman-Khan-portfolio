@@ -343,7 +343,7 @@ function App() {
           </div>
         </section>
 
-        <section id="contact" className="mx-auto max-w-6xl px-6 py-24 text-center">
+        <section id="contact" className="mx-auto max-w-6xl px-6 py-24 text-center [&_p]:mx-auto [&_p]:text-center">
           <SectionTitle
             eyebrow="Let's connect"
             title="Get In Touch"
